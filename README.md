@@ -187,6 +187,7 @@ In order to produce a uniquely identifiable distribution:
 Feedstock Maintainers
 =====================
 
+* [@Hckjs](https://github.com/Hckjs/)
 * [@kosack](https://github.com/kosack/)
 * [@maxnoe](https://github.com/maxnoe/)
 
