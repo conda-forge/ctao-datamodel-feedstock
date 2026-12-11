@@ -1,4 +1,4 @@
-{% set version = "1.5.1" %}
+{% set version = "1.5.2" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/c/ctao-datamodel/ctao_datamodel-{{ version }}.tar.gz
-  sha256: 12bf0f03484e9b65703bfe160b93b1ca456d6fd2beace45fd6b1c46d9967af00
+  sha256: d511ebf8ea0314dee86ab6846d1638e07776ccc389091691b0ae9f72b1165865
 
 build:
   noarch: python
